@@ -57,7 +57,7 @@ gem "rswag-ui"                     # Swagger UI for API docs
 # ============================================
 # Supabase & Storage
 # ============================================
-gem "image_processing", "~> 1.2"   # Active Storage variants
+gem "image_processing", "~> 2.0"   # Active Storage variants
 gem "aws-sdk-s3", require: false   # S3-compatible storage (Supabase)
 
 # ============================================
