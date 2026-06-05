@@ -5,7 +5,7 @@ ruby "3.3.6"
 # ============================================
 # Core Rails
 # ============================================
-gem "rails", "~> 8.1.2"
+gem "rails", "~> 8.1.3"
 gem "propshaft"                    # Modern asset pipeline
 gem "pg", "~> 1.1"                 # PostgreSQL adapter
 gem "puma", ">= 5.0"               # Web server
