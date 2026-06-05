@@ -74,7 +74,7 @@ gem "appsignal"                    # APM and error tracking
 # Utilities
 # ============================================
 gem "pagy", "~> 43.5"              # Fast pagination
-gem "discard", "~> 1.3"            # Soft deletes
+gem "discard", "~> 2.0"            # Soft deletes
 gem "tzinfo-data", platforms: %i[windows jruby]
 
 # ============================================
